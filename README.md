@@ -1,6 +1,3 @@
-> *“İnsan bu dünyaya ilim ve dua vasıtasıyla tekemmül etmek için gelmiştir.”*  
-> — **Bediüzzaman Said Nursî**
-
 ﻿# 🌌 superposition-academy / Mühendislik Müfredatı
 
 Bu depo, **kuantum mühendisliği** ve **kuantum sistem mimarisi** alanında ileri düzey bir öğrenme yolu sunmak için hazırlanmıştır. Amaç, kuantum fiziğini sadece teori olarak bırakmayıp, onu gerçek donanım kontrolü, hata düzeltme ve algoritma geliştirme süreçlerine taşımaktır.
